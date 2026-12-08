@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Lina 
 
-<!--
-**linaa-hu/linaa-hu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Avignon University, currently on exchange
+at Pusan National University (South Korea). Graduating in summer 2027,
+then continuing with a Master's.
 
-Here are some ideas to get you started:
+I work on machine learning and deep learning, with a base in
+probability and statistics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Python · PyTorch · Keras · Pandas · SQL · R · C/C++ · Java · PHP
+
+**Featured projects**
+- Air quality forecasting: PM2.5 prediction with a GRU network
+- Bluetooth mobile radar: live distance readings from an ultrasonic sensor
+- Movie review platform: film profiles, reviews and ratings
+
+**Contact:** [LinkedIn](https://linkedin.com/in/lina-ben-abdelkader-064497348) · linabenabdelkader6@gmail.com
